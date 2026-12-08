@@ -77,9 +77,9 @@ The reported training runs used Python 3.10.19 with PyTorch 2.11.0 (2.11.0.dev20
 
 ## Access and licence
 
-The GitHub repository is private during peer review. At submission, the authors provide the editors and reviewers with a copy of the code through the journal's submission system.
+The GitHub repository is publicly available.
 
-The accompanying Zenodo deposit is restricted during peer review and stores supporting analysis artefacts. Raw GISAID sequences are not redistributed. Editors and reviewers may contact the corresponding authors regarding access; reuse of GISAID-derived materials remains subject to the GISAID Database Access Agreement and its publication restrictions.
+The accompanying Zenodo deposit stores supporting analysis artefacts. Raw GISAID sequences are not redistributed; reuse of GISAID-derived materials remains subject to the GISAID Database Access Agreement and its publication restrictions.
 
 The [MIT licence](LICENSE) covers the source code in `code/`. Data-use terms are described in the [results inventory](results/README.md#data-use).
 
