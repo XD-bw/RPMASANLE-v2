@@ -1,0 +1,17 @@
+﻿Raw_Index,Standard_Index,Protein_Domain,Domain_Position,CA07_Ref_AA,Source_AA,Source_Freq,Recovered_AA,Recovered_Freq,Standard_Mutation_Tag,Type
+8,-9,Signal Peptide,SP_8,L,L,88.61%,M,94.76%,L(SP8)M,Substitution
+71,54,HA1,HA1_54,K,K,97.30%,Q,98.51%,K54Q,Substitution
+146,129,HA1,HA1_129,N,N,77.81%,D,98.90%,N129D,Substitution
+147,130,HA1,HA1_130,K,K,92.83%,N,99.03%,K130N,Substitution
+154,137,HA1,HA1_137,P,P,94.35%,S,70.14%,P137S,Substitution
+173,156,HA1,HA1_156,N,N,92.74%,K,99.16%,N156K,Substitution
+178,161,HA1,HA1_161,L,L,94.68%,I,98.97%,L161I,Substitution
+202,185,HA1,HA1_185,S,T,55.02%,I,98.38%,T185I,Substitution
+203,186,HA1,HA1_186,A,A,95.27%,T,99.16%,A186T,Substitution
+206,189,HA1,HA1_189,Q,Q,91.81%,E,99.03%,Q189E,Substitution
+241,224,HA1,HA1_224,E,E,97.64%,A,99.68%,E224A,Substitution
+267,250,HA1,HA1_250,V,V,93.76%,A,99.29%,V250A,Substitution
+276,259,HA1,HA1_259,R,R,99.16%,K,98.77%,R259K,Substitution
+325,308,HA1,HA1_308,K,K,96.96%,R,97.22%,K308R,Substitution
+435,418,HA2,HA2_91,I,I,95.53%,V,91.86%,I418V,Substitution
+523,506,HA2,HA2_179,E,E,89.03%,D,99.29%,E506D,Substitution

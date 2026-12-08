@@ -1,0 +1,19 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Inputs: GISAID export, ESM-2 weights, Prism project, curated table
+data/
+
+# Everything the pipeline produces; only results/ is versioned
+outputs/
+
+# Model weights and feature tensors
+*.pth
+*.pt
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

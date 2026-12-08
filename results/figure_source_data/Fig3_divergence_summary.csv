@@ -1,0 +1,36 @@
+﻿panel,quantity,category,subgroup,value,definition
+a,predictions_per_model,all,,7920,1584 sequences x 5 trials
+a,predicted_hosts,Baseline,Human,860,10.9% of predictions
+a,predicted_hosts,Baseline,Swine,7048,89.0% of predictions
+a,predicted_hosts,Baseline,Avian,12.0,0.2% of predictions
+a,predicted_hosts,RPMASANLE,Human,7790,98.4% of predictions
+a,predicted_hosts,RPMASANLE,Swine,122,1.5% of predictions
+a,predicted_hosts,RPMASANLE,Avian,8.0,0.1% of predictions
+b,target_human_sequences,all,,5800,target human pool
+b,divergence_set_size,all,,1584,27.3% of the target human pool
+b,subtype_in_target_human,H1N1,,2573,44.4% of the pool
+b,subtype_in_divergence_set,H1N1,,1547,97.7% of the set
+b,within_subtype_divergence,H1N1,,60.1,percent of the subtype pool
+b,subtype_in_target_human,H3N2,,3220,55.5% of the pool
+b,subtype_in_divergence_set,H3N2,,36.0,2.3% of the set
+b,within_subtype_divergence,H3N2,,1.1,percent of the subtype pool
+b,subtype_in_target_human,Other,,7.0,0.1% of the pool
+b,subtype_in_divergence_set,Other,,1.0,0.1% of the set
+b,within_subtype_divergence,Other,,14.3,percent of the subtype pool
+c,target_human_by_year,2022,,1031,sequences
+c,divergence_set_by_year,2022,,105,sequences
+c,divergence_rate_by_year,2022,,10.2,percent
+c,target_human_by_year,2023,,1001,sequences
+c,divergence_set_by_year,2023,,276,sequences
+c,divergence_rate_by_year,2023,,27.6,percent
+c,target_human_by_year,2024,,1424,sequences
+c,divergence_set_by_year,2024,,434,sequences
+c,divergence_rate_by_year,2024,,30.5,percent
+c,target_human_by_year,2025,,2093,sequences
+c,divergence_set_by_year,2025,,720,sequences
+c,divergence_rate_by_year,2025,,34.4,percent
+c,target_human_by_year,2026,,251,sequences
+c,divergence_set_by_year,2026,,49.0,sequences
+c,divergence_rate_by_year,2026,,19.5,percent; 2026 covers January-April
+d,baseline_incorrect_all_trials,Baseline,,969,61.2% of the set
+d,complete_model_correct_all_trials,RPMASANLE,,1481,93.5% of the set

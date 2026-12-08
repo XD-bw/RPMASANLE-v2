@@ -1,0 +1,8 @@
+# Figure 1, Figure 2, Figure 3, Figure 5 and Fig. S1 plotting, and the adjusted Rand
+# index calculation. Tested on Python 3.13.9 (Python 3.11 or newer is required).
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.7
+scipy==1.16.3
+scikit-learn==1.7.2
+threadpoolctl>=3.1

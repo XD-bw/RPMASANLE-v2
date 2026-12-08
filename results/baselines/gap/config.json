@@ -1,0 +1,57 @@
+{
+  "gap_to_end": {
+    "1": 2021,
+    "2": 2020,
+    "3": 2019,
+    "4": 2018,
+    "5": 2017,
+    "6": 2016,
+    "7": 2015
+  },
+  "gaps_run": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "gaps_in_final_table": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "source_start": 2009,
+  "test_window": [
+    2022,
+    2026
+  ],
+  "seeds": [
+    53,
+    554,
+    2026,
+    996,
+    127
+  ],
+  "models": [
+    "baseline",
+    "RPMASANLE"
+  ],
+  "epochs": 100,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "lmmd_weight": 1.0,
+  "lambda_gamma": -10,
+  "entropy_weight": 0.1,
+  "layer_weights": {
+    "sf1": 0.3,
+    "sf2": 0.7
+  },
+  "note": "model.eval() runs before scoring a reused checkpoint, so the source forward pass does not update the BatchNorm statistics"
+}

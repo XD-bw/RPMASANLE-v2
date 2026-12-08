@@ -1,0 +1,21 @@
+{
+  "split_seed": 20240,
+  "val_fraction": 0.15,
+  "seeds": [
+    53,
+    554,
+    2026,
+    996,
+    127
+  ],
+  "n_seeds": 5,
+  "epochs": 60,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "max_len": 600,
+  "channels": 21,
+  "width": 128,
+  "protocol": "select epoch on train/val, refit on all 6801 source sequences, evaluate once on target",
+  "target_usage": "target is never used during training or epoch selection"
+}

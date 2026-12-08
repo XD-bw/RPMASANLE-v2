@@ -1,0 +1,53 @@
+﻿============================================================================================
+Single-point replication index  S = S1 + S2 + 1·S3
+  S1 = displacement projection along the non-human -> human direction in the bottleneck representation (mean over 4 variants)
+  S2 = displacement projection along the LDA human-vs-rest direction in the attention representation (mean over 2 variants)
+  S3 = representation perturbation of the substitution in the local windows (±7/±15/±30; mean over the three windows)
+  each component is standardised by its own background SD and then summed (1 : 1 : 1); all standardisation parameters come from 400 random background mutations
+============================================================================================
+  label = d_mean_24_72 (mean of Δ over 24/48/72 h); n = 16
+  the index covers 17 variants (including N156K, which could not be rescued and have no Δ), and the statistics use the 16 that have a Δ
+  label source = GraphPad Prism raw data (WT convention = unified)
+  WT curve used by each mutation: WT-A -> ['E224A', 'K130N', 'A186T', 'K54Q']; WT-B -> ['L(SP8)M', 'V250A', 'I418V', 'S185I', 'R259K', 'E506D', 'S185T', 'N129D', 'K308R', 'Q189E', 'P137S', 'L161I']
+
+  Spearman rho            = +0.7971   analytic p = 0.000218
+  Kendall tau_b           = +0.5833
+  permutation test p (20000) = 0.000450
+  Bootstrap 95% CI        = [+0.450, +0.919]
+  Leave-one-out rho       = +0.794  [+0.761, +0.854]
+  strong group (Δ≥1.0, n=9) mean S = +0.707
+  remaining    (n=7) mean S = -1.695
+  Mann-Whitney U test p   = 0.001661
+
+  -- only the 13 mutations of the Figure 1 main panel are kept (the other 3, K54Q/K308R/N129D, are Prism supplementary data) --
+  Spearman rho = +0.8516   p = 0.000220   tau_b = +0.6410
+
+  -- robustness to the label definition --
+  d24            rho = +0.809   tau_b = +0.617
+  d48            rho = +0.771   tau_b = +0.567
+  d72            rho = +0.700   tau_b = +0.533
+  d_mean_24_72   rho = +0.797   tau_b = +0.583
+  d_auc          rho = +0.685   tau_b = +0.433
+
+============================================================================================
+Mutation  S1_bottleneck  S2_attention  S3_context         S       d24       d48       d72  d_mean_24_72  Rank_S  Rank_S_rescued  Rank_exp  dRank
+ L(SP8)M       1.121335      2.011948    0.299740  3.433022  2.732951  1.747981  1.458525      1.979819     1.0             1.0       3.0    2.0
+   N156K       1.224052      1.328199   -0.632053  1.920199         —         —         —             —     2.0               —         —      —
+   V250A       1.239128      0.866904   -0.697141  1.408891  2.724721  1.898006  1.513475      2.045401     3.0             2.0       1.0    1.0
+   I418V       0.992092      1.548968   -1.194748  1.346312  2.676120  1.784567  1.425131      1.961939     4.0             3.0       5.0    2.0
+   S185I       0.891311      0.994493   -0.727234  1.158570  2.707219  1.786986  1.411671      1.968625     5.0             4.0       4.0    0.0
+   R259K       0.241058      0.493146   -0.188920  0.545284  2.724159  1.773042  1.464799      1.987334     6.0             5.0       2.0    3.0
+   E224A      -0.078924      0.845176   -0.307087  0.459166  1.204286  0.985680  1.081603      1.090523     7.0             6.0       9.0    3.0
+   E506D       0.738841      0.717054   -1.014695  0.441200  2.657547  1.491655  1.265165      1.804789     8.0             7.0       7.0    0.0
+   S185T       0.666656      0.951897   -1.472379  0.146173  2.700979  1.635488  1.301207      1.879224     9.0             8.0       6.0    2.0
+   N129D       0.057803      0.541134   -0.873967 -0.275030  0.242110  0.027497  0.036851      0.102153    10.0             9.0      13.0    4.0
+   K130N      -0.823809      0.659029   -0.844819 -1.009599  0.868143  0.566489  0.705171      0.713268    11.0            10.0      10.0    0.0
+   A186T       0.140820      0.168666   -1.517145 -1.207659 -1.405192 -1.550070 -1.151346     -1.368869    12.0            11.0      16.0    5.0
+   K308R      -1.132433      0.461977   -1.069173 -1.739629 -0.165604 -0.222705 -0.094449     -0.160919    13.0            12.0      14.0    2.0
+    K54Q      -0.356791     -0.592561   -0.885797 -1.835149  0.156095  0.199900  0.339572      0.231855    14.0            13.0      12.0    1.0
+   Q189E      -1.355135     -0.598495   -0.619406 -2.573036  2.183724  1.599059  1.441025      1.741269    15.0            14.0       8.0    6.0
+   P137S      -1.190147     -1.168161   -0.229892 -2.588201 -0.727941 -0.705260 -0.497930     -0.643710    16.0            15.0      15.0    0.0
+   L161I      -0.986483     -1.356304   -0.864904 -3.207691  0.412195  0.268568  0.464999      0.381921    17.0            16.0      11.0    5.0
+============================================================================================
+  mean rank deviation |Δrank| = 2.25 (n=16; S ranks are over the 16 rescuable variants, as in the paper table)
+  if the S ranks are taken over all 17 variants (including N156K): |Δrank| = 2.56

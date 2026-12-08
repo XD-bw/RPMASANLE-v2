@@ -1,0 +1,17 @@
+# Python dependencies for the analysis. The figure scripts and the replication-index
+# statistics were tested on Python 3.13.9 (Python 3.11 or newer is required).
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+matplotlib==3.10.7
+tqdm==4.67.1
+biopython==1.86
+
+# Versions used for the reported training runs (Python 3.10.19, torch
+# 2.11.0.dev20251216+cu128). They are not exercised by the figure scripts.
+torch==2.11.0
+transformers==4.57.3
+
+# PyMuPDF reads the curves from Figure1.pdf in script 13.
+PyMuPDF==1.28.2
