@@ -27,7 +27,7 @@ Table 1 and Supplementary Table S2 are summarised in `results/figure_source_data
 
 The divergence set is distributed as an accession list only (`results/divergence_set/divergence_set_1584_accessions.csv`); per-record host, subtype and year fields are not redistributed. GISAID-derived materials remain subject to the GISAID Database Access Agreement.
 
-The replication-index labels can be rebuilt without the GraphPad Prism project, because `13_replication_statistics.py` accepts the long-table export (`sheet, series, x, replicate, value`) as its label source and reads `results/replication_index/prism_raw_long.csv` when the pipeline has not produced one:
+When running the full pipeline (after generating the sequence features and model checkpoints), the replication-index labels can be rebuilt without the GraphPad Prism project: `13_replication_statistics.py` accepts the long-table export (`sheet, series, x, replicate, value`) and falls back to `results/replication_index/prism_raw_long.csv` when no pipeline export is present (archived outputs are already provided in `results/replication_index/`):
 
 ```sh
 python code/analysis/13_replication_statistics.py --labels-csv results/replication_index/prism_raw_long.csv --no-ablation
